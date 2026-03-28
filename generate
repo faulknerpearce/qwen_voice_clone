@@ -1,0 +1,7 @@
+#!/bin/bash
+# Audio Generation Alias
+# Usage: ./generate inputs/text_to_synthesize.txt
+#        ./generate -v austin inputs/text.txt
+#        ./generate -s inputs/text.txt
+
+python3 scripts/generate_audio.py "$@"

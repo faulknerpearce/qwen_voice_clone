@@ -1,0 +1,18 @@
+# Qwen Voice Clone - Dependencies
+# Python 3.10+ required
+
+# DashScope SDK for Qwen TTS
+dashscope>=1.23.9
+
+# HTTP requests for voice cloning API
+requests>=2.31.0
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# Audio streaming (optional, for real-time playback)
+pyaudio>=0.2.13
+
+# Development
+pytest>=7.4.0
+pytest-asyncio>=0.21.0

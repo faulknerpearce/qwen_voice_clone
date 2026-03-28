@@ -1,0 +1,5 @@
+#!/bin/bash
+# Voice Clone Alias
+# Usage: ./clone seeds/my_voice.wav my_voice_name
+
+python3 scripts/create_voice_clone.py "$@"
