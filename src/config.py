@@ -46,13 +46,11 @@ AUDIO_FORMAT = "audio/wav"
 
 # Voice IDs - Named voices for easy selection
 VOICE_IDS = {
-    "austin": "qwen-tts-vc-austin-voice-20260308112328421-3292",
+    "austin": "qwen-tts-vc-austin-voice-20260320095856899-0eeb",
     "tylah": "qwen-tts-vc-austin-voice-20260308123852354-244d",
     "nicole": "qwen-tts-vc-austin-voice-20260308125523273-f2e5",
     "indian": "qwen-tts-vc-austin-voice-20260308113357568-670d",
     "asian": "qwen-tts-vc-austin-voice-20260308114043232-1368",
-    "nlw": "qwen-tts-vc-austin-voice-20260309091308224-38c0",
-    "aseryx": "qwen-tts-vc-austin-voice-20260320095856899-0eeb",
 }
 
 # Default voice for audio generation

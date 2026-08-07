@@ -1,0 +1,77 @@
+The AI data market is building standards. It's forgetting to build proof.
+
+The AI industry has a data problem everyone sees and no one has solved.
+
+Public training data is exhausted. The datasets that trained GPT-4, Claude, and Gemini have been scraped, filtered, and recycled until the marginal return on another pass is near zero. Frontier models now need something different: proprietary, domain-specific, real-world data locked inside hospitals, banks, law firms, and research institutions.
+
+Those institutions can't simply hand it over.
+
+A hospital with 20 years of clinical records doesn't have a "sell data" button. That data is governed by HIPAA, IRBs, patient consent, and compliance teams that reject any deal introducing custody risk. Banks face the same barriers—regulatory exposure, client confidentiality, competitive sensitivity. The data exists. The demand exists. The transaction rails do not.
+
+The industry knows this and is trying to respond.
+
+The benchmarking wave.
+
+Over the past year we've seen a genuine push to standardize what "good" AI training data looks like. Companies are releasing benchmark datasets, quality frameworks, and evaluation rubrics so buyers can speak a shared language.
+
+This is real progress. For years data procurement was the Wild West—NDAs, sample sets, and crossed fingers. Benchmarks create clarity: an AI lab can now say "we need data meeting X completeness, Y accuracy, Z compliance coverage" and mean something concrete.
+
+But benchmarks only solve half the equation.
+
+A benchmark defines the bar. It does not let an institution prove their data clears that bar without exposing the data itself.
+
+The trust gap.
+
+A typical regulated-industry data deal today still looks like this:
+
+An AI lab wants clinical data. An institution says theirs is comprehensive, clean, and compliant. The lab says "prove it."
+
+NDA, legal reviews, curated, de-identified samples, months of back-and-forth, often the deal dies. Not because the data was bad or the price wrong, but because neither side could verify claims without unacceptable risk.
+
+Most institutions never even try. The friction is so high that an entire middleman industry has sprung up to route around it: Tempus, Truveta, Flatiron Health, Segmed. They pay hospitals for de-identified records and resell to AI labs and pharma (Tempus closed a $70M GSK deal; Truveta is building a 10-million-patient genome database). A 2025 STAT investigation showed this wave accelerating.
+
+This intermediary model is the market's current answer. It's a bad answer.
+
+Institutions sell at a fraction of true value and lose downstream control. AI labs receive data stripped of the very context that made it valuable. De-identification removes signal along with risk. The middleman pockets the margin that should have gone to the original owner. Meanwhile HIPAA enforcement on AI is up 340% and the walls are rising, not falling.
+
+The system isn't just slow—it's structurally misaligned. The owners of the most valuable data have the least ability to monetize it, and the workaround destroys value for everyone.
+
+Benchmarks don't fix this. You can write the most rigorous quality standard in the world, but if the only way to verify a dataset meets it is to look at the raw data or trust a middleman who claims they already checked, you haven't solved the problem. You've just added another layer of trust to a system failing because of trust.
+
+What verification actually requires.
+
+The missing layer is verification infrastructure: a way for a data provider to prove specific, measurable claims about their dataset without revealing the dataset itself—and a way for the buyer to verify those claims mathematically before any money changes hands.
+
+Zero-knowledge proofs make this possible. An institution can prove:
+
+Their dataset contains X records spanning Y time period.
+
+It meets defined completeness thresholds.
+
+It satisfies specific regulatory compliance checks.
+
+It has the statistical properties the buyer needs.
+
+Without it the buyer ever seeing a single record. The proof is either true or false. No trust required.
+
+This changes the economics of every deal. No sample sets, no NDA-for-evaluation dance, no months of legal friction. The seller proves value; the buyer verifies quality. Risk collapses.
+
+Standards and proof are two halves of the same infrastructure.
+
+The market is treating benchmarking and verification as the same problem. They're not. They're complementary.
+
+Benchmarks define the bar. Verification infrastructure enforces it.
+
+One without the other leaves the same gap that has killed regulated data deals for years.
+
+Define the standard. Then prove you clear it. That's how data markets actually scale.
+
+The shift that's coming.
+
+The AI training data market is ~$3.6B today and projected to exceed $23B by 2034. That growth only happens if institutions actually participate. Right now most are on the sidelines—not because they don't want revenue, but because they can't monetize without risk their compliance teams, boards, and regulators won't accept.
+
+The infrastructure that unlocks them isn't a shinier marketplace or a more trusted broker. It's a verification layer that removes the need for trust entirely.
+
+That's the layer we're building at Aseryx.
+
+If you're an institution sitting on decades of proprietary data you can't safely monetize, or an AI team spending months negotiating access that should take days, this is the problem we want to solve with you.

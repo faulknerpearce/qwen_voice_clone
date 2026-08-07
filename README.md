@@ -7,7 +7,6 @@ Voice cloning and audio generation tools using Qwen TTS.
 ### 1. Set Up Virtual Environment
 
 ```bash
-python3 -m venv qwen-tts-venv
 source qwen-tts-venv/bin/activate  # macOS/Linux
 ```
 

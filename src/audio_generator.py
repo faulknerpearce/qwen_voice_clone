@@ -161,7 +161,9 @@ class AudioGenerator:
 
         # Finish and wait
         qwen_tts_realtime.finish()
+        time.sleep(0.5)  # Allow final audio frames to be processed
         callback.wait_for_finished()
+        time.sleep(0.2)  # Allow WebSocket to close cleanly
 
         # Store metrics
         self._session_id = qwen_tts_realtime.get_session_id()
